@@ -1,0 +1,6 @@
+{
+  "name": "ATLAS LEAGUE",
+  "description": "Moroccan-inspired eFootball and FIFA tournament management platform for 16 teams with live standings, fixture generation, analytics, and automated poster export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

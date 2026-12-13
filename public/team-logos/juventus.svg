@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 124" width="200" height="248">
+  <title>Juventus FC</title>
+  <rect x="4" y="4" width="92" height="116" rx="18" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/>
+  <rect x="9" y="9" width="82" height="106" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  <g transform="translate(22.9, 18.9)">
+    <path id="j-icon" fill="#0B0F19" d="M43.2,45.3c0,20.9-8.8,26.2-26.8,35a83.82016,83.82016,0,0,0,10.7,5.9c13.8-6.5,27.1-15.1,27.1-37.9V0h-11ZM32.7,0H0V9.6H21.7V40.3c0,14-.9,15.3-19.1,23.5A35.06586,35.06586,0,0,0,8.1,73c20.6-9.2,24.6-13.9,24.6-29.8Z"/>
+  </g>
+</svg>
